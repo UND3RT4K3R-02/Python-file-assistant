@@ -55,7 +55,7 @@ python Project01.py YourName
 For example:
 
 ```bash
-python Project01.py Ahmad
+python Project01.py John
 ```
 
 The program will then guide you through the available options.
