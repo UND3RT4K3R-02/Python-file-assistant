@@ -41,7 +41,6 @@ Project01/
 ├── requirements.txt
 ├── .gitignore
 ├── LICENSE
-└── GITHUB_UPLOAD_CHECKLIST.md
 ```
 
 ## Usage
