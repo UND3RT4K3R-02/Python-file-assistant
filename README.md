@@ -1,51 +1,69 @@
-# File Assistant — Project 01
+# Python File Assistant — Project 01
 
-A beginner Python command-line project for practicing basic file handling, user input, and conditional statements.
+A beginner Python command-line application for reading and rewriting text files.
 
 ## Project Description
 
-This project is an interactive command-line file assistant written in Python.
+This is my first Python project.
 
-The program allows the user to:
+The program is a simple command-line file assistant. It greets the user, presents two available features, and allows the user to either **read/open** a text file or **rewrite** one.
 
-* Enter their name and receive a personalized greeting.
-* View the available text files.
-* Select a text file to open and read.
-* Select a text file to rewrite.
-* Enter three new lines of text to write into the selected file.
-
-The project currently works with:
+The available files are:
 
 * `test.txt`
 * `warmup.txt`
 * `ex15_sample.txt`
 
-## Setup
+This organizes the main program inside an `Intro()` function and uses conditional statements to handle the user's selected feature.
 
-### Requirements
+## Features
+
+### 1. Read/Open Files
+
+The user can select **Read/open files.** and choose one of the available text files.
+
+The program opens the selected file and displays its contents.
+
+### 2. Rewrite Files
+
+The user can select **rewrite files.** and choose a file to rewrite.
+
+The program:
+
+1. Opens the selected file in write mode.
+2. Erases its existing contents.
+3. Requests three new lines from the user.
+4. Writes the new lines to the file.
+5. Closes the file.
+
+> **Warning:** Rewriting a file removes its existing contents. Do not use this feature on important files without a backup.
+
+### 3. Command Error Handling
+
+If the user enters a command that does not match the available features, the program displays:
+
+```text
+COMMAND ERROR
+```
+
+If the user enters a filename that is not available, the program reports that the file does not exist.
+
+## Requirements
 
 * Python 3.x
-* The three `.txt` files should be located in the same directory as `Project01.py`.
+* The following text files should be in the same directory as `Project01.py`:
+
+```text
+test.txt
+warmup.txt
+ex15_sample.txt
+```
 
 No external Python packages are required.
 
-### Project Structure
+## How to Run
 
-```text
-Project01/
-├── Project01.py
-├── test.txt
-├── warmup.txt
-├── ex15_sample.txt
-├── README.md
-├── requirements.txt
-├── .gitignore
-├── LICENSE
-```
-
-## Usage
-
-Run the program from your terminal:
+Open a terminal in the project directory and run:
 
 ```bash
 python Project01.py YourName
@@ -57,64 +75,60 @@ For example:
 python Project01.py John
 ```
 
-The program will then guide you through the available options.
+The program will greet you and ask which feature you want to use.
 
-### Reading a File
-
-The program displays the available `.txt` files and asks which one you want to open.
-
-For example:
+## Example
 
 ```text
-Which file would you like to open?, sir
->>> test.txt
+Hi John, I'm Project01.py your Assistant.
+Here are the features i have below:
+(1) Read/open files.
+(2) rewrite files.
+What feature would you like to use? Sir
+>>> Read/open files.
 ```
 
-The contents of the selected file are then displayed.
+You can then select one of the available text files.
 
-### Rewriting a File
+## Concepts Practiced
 
-The program can also rewrite one of the available files.
+This project demonstrates:
 
-It asks for three lines of new text and writes them into the selected file.
-
-> **Warning:** The rewrite feature opens the file using write mode (`"w"`), which removes the existing contents before writing the new text. Do not use it on important files without making a backup.
-
-## Features
-
-* Command-line arguments
-* Personalized user greeting
-* Interactive user input
-* Text file reading
-* Text file writing
-* File truncation
-* File selection
-* Conditional logic
-* Basic command-line interface
-
-## Concepts Learned
-
-This project practices the following Python concepts:
-
-* `sys.argv`
+* Importing from the `sys` module
+* Command-line arguments with `argv`
+* Functions
 * Variables
 * Strings
 * f-strings
 * `input()`
 * `if`, `elif`, and `else`
-* `open()`
+* File opening with `open()`
 * Reading files with `.read()`
 * Writing files with `.write()`
-* File truncation with `.truncate()`
+* Truncating files with `.truncate()`
 * Closing files with `.close()`
-* Basic command-line interaction
+* User interaction through the command line
+* Basic error handling with conditional statements
+
+## Project Structure
+
+```text
+Python-file-assistant/
+├── Project01.py
+├── test.txt
+├── warmup.txt
+├── ex15_sample.txt
+├── README.md
+├── .gitignore
+└── LICENSE
+```
 
 ## Project Status
 
-This is Project 01 in my Python learning journey.
+**Project 01 — Updated Version**
 
-The purpose of the project is to practice Python fundamentals and basic file handling through a simple command-line application.
+This project is part of my Python learning journey and focuses on strengthening fundamental Python programming and file-handling skills.
 
 ## Author
 
-Ahmad Nasir
+**Ahmad Nasir**
