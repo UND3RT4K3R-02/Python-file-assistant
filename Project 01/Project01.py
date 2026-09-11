@@ -6,46 +6,49 @@ filename_01 = "test.txt"
 filename_02 = "warmup.txt"
 filename_03 = "ex15_sample.txt"
 
-def Intro():
+def Intro__init__():
 
     print(f"Hi {user_name}, I'm {Script} your Assistant.")
     print("Here are the features i have below:")
 
+    print("NOTICE!!: INDICATE WITH NUMBERS")
+
     print("(1) Read/open files.\n(2) rewrite files.")
+    
     print("What feature would you like to use? Sir")
 
-    Y = input(Blood)
+    Y = int(input(Blood))
 
-    if Y == "Read/open files.":
+    if Y == 1:
 
         print("Here are the files available, sir")
-        print("test.txt \nwarmup.txt \nex15_sample.txt \n")
+        print("(1) test.txt \n(2) warmup.txt \n(3) ex15_sample.txt \n")
         print("Which file would you like to open?, sir")
 
-        X = input(Blood)
+        X = int(input(Blood))
 
-        if X == 'test.txt':
+        if X == 1:
             txt_01 = open(filename_01)
             print(txt_01.read())
 
-        elif X == 'warmup.txt':
+        elif X == 2:
             txt_02 = open(filename_02)
             print(txt_02.read())
 
-        elif X == 'ex15_sample.txt':
+        elif X == 3:
             txt_03 = open(filename_03)
             print(txt_03.read())
         else:
             print("NO SUCH FILE")
 
-    elif Y == "rewrite files.":
+    elif Y == 2:
 
         print("Which file would you like to rewrite sir?")
-        print("test.txt \nwarmup.txt \nex15_sample.txt \n")
+        print("(1) test.txt \n(2) warmup.txt \n(3) ex15_sample.txt \n")
     
-        V = input(Blood)
+        V = int(input(Blood))
 
-        if V == "test.txt":
+        if V == 1:
 
             print(f"I'm going to rewrite {filename_01}")
             print("hit ENTER to continue")
@@ -69,7 +72,7 @@ def Intro():
             print("Now open the file and check it out")
             target.close()
 
-        elif V == "warmup.txt":
+        elif V == 2:
 
             print(f"I'm going to rewrite {filename_02}")
             print("hit ENTER to continue")
@@ -93,7 +96,7 @@ def Intro():
             print("Now open the file and check it out")
             target.close()
 
-        elif V == "ex15_sample.txt":
+        elif V == 3:
 
             print(f"I'm going to rewrite {filename_03}")
             print("hit ENTER to continue")
@@ -121,4 +124,4 @@ def Intro():
     else:
         print("COMMAND ERROR")
        
-Intro()
+Intro__init__()
